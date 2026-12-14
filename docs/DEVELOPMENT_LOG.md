@@ -1,5 +1,5 @@
 
-# Caffora - Development Log
+# Cafeconnect - Development Log
 
 ## December 10, 2026
 - Initial Flutter project structure uploaded.
