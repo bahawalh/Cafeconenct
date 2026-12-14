@@ -42,3 +42,6 @@
 
 ### Current Status
 - The app does not build yet because related screens and widgets are still to be uploaded.
+
+## 14 December 2026 - Abdul Maab
+- Added the product detail screen.
