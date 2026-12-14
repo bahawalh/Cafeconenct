@@ -34,3 +34,11 @@
 
 ### Next Steps
 - Add the login screen and main navigation.
+
+## December 14, 2026
+### Product Widgets (Umer Faisal Rasheed)
+- Added reusable product widgets: product image, rating row, product card and product grid card.
+- Added helper functions for quick add and opening a product.
+
+### Current Status
+- The app does not build yet because related screens and widgets are still to be uploaded.
