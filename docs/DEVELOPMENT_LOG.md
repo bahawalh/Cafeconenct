@@ -46,8 +46,8 @@
 ## 14 December 2026 - Abdul Maab
 - Added the product detail screen.
 
-## 16 December 2026 - Abdul Maab
+## 15 December 2026 - Abdul Maab
 - Added the cart screen.
 
-## 14 December 2026 - Bahawal
+## 15 December 2026 - Bahawal
 - Added the common widgets.
