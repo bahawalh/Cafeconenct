@@ -51,3 +51,6 @@
 
 ## 15 December 2026 - Bahawal
 - Added the common widgets.
+
+## 15 December 2026 - Umer
+- Added the home screen.
