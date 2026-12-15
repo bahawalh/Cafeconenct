@@ -48,3 +48,6 @@
 
 ## 16 December 2026 - Abdul Maab
 - Added the cart screen.
+
+## 14 December 2026 - Bahawal
+- Added the common widgets.
