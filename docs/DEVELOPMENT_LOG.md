@@ -60,3 +60,6 @@
 
 ## 15 December 2026 - Abdul Maab
 - Added the customize screen.
+
+## 16 December 2026 - Abdul Maab
+- Added the customize screen.
