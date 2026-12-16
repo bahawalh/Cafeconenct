@@ -66,3 +66,6 @@
 
 ## 16 December 2026 - Fakhar
 - Added the order success screen.
+
+## 16 December 2026 - Umer
+- Added the menu screen.
