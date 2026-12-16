@@ -54,3 +54,6 @@
 
 ## 15 December 2026 - Umer
 - Added the home screen.
+
+## 16 December 2026 - Bahawal
+- Added the login screen.
