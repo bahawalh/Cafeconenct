@@ -57,3 +57,6 @@
 
 ## 16 December 2026 - Bahawal
 - Added the login screen.
+
+## 15 December 2026 - Abdul Maab
+- Added the customize screen.
