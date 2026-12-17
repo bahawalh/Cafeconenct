@@ -30,7 +30,7 @@
 - Review menu data.
 - Inspect AppState and local storage.
 
-## December 13, 2026 
+## December 13, 2026 - Bahawal
 ### Splash Screen
 - Added the splash screen with the CaféConnect logo animation and loading indicator.
 - It waits 3 seconds, then routes to the login screen or main screen based on login status.
