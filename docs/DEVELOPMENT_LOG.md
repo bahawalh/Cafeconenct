@@ -75,3 +75,6 @@
 
 ## 17 December 2026 - Umer
 - Added the favorites screen.
+
+## 17 December 2026 - Fakhar
+- Added the orders screen.
