@@ -78,3 +78,6 @@
 
 ## 17 December 2026 - Fakhar
 - Added the orders screen.
+
+## 17 December 2026 - Bahawal
+- Added the main navigation.
