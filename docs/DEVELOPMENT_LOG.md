@@ -72,3 +72,6 @@
 
 ## 17 December 2026 - Abdul Maab
 - Added the checkout screen.
+
+## 17 December 2026 - Umer
+- Added the favorites screen.
