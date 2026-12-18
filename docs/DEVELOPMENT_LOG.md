@@ -162,3 +162,6 @@
 
 ## 18 December 2026 - Fakhar
 - Added the profile screen.
+
+## 19 December 2026 - Bahawal
+- Added the admin menu screen.
