@@ -159,3 +159,6 @@
 
 ### Next Steps
 - Run Flutter analysis, test the full ordering flow on Android and fix any bugs before final submission.
+
+## 18 December 2026 - Fakhar
+- Added the profile screen.
