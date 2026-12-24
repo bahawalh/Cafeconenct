@@ -1,164 +1,120 @@
 # Cafeconnect - Development Log
 
-## December 10, 2026 
-- Initial Flutter project structure uploaded.
-- Project folders and configuration files added.
-- Initial GitHub repository setup completed.
+10 December 2026: Project Setup
+Uploaded the initial Flutter project structure, folders and configuration files.
+Completed the initial GitHub repository setup.
 
-### Current Status
-- Base project is set up and available on GitHub.
+Status: Base project available on GitHub.
+Next: Audit the project structure, dependencies and code analysis.
 
-### Next Steps
-- Audit the project structure, dependencies and code analysis.
+11 December 2026: Project Audit
+Reviewed the Flutter project structure.
+Verified the GitHub connection, main branch and remote URL.
+Verified Flutter dependencies.
+Ran Flutter static analysis: no issues found.
 
-## December 11, 2026 
-### Project Audit
-- Reviewed the Flutter project structure.
-- Verified GitHub repository connection.
-- Checked the main branch and remote URL.
-- Verified Flutter dependencies.
-- Ran Flutter static analysis.
-- Result: No issues found.
+Status: Application runs on Android and analysis passes.
+Next: Review the data models, menu data, AppState and local storage.
 
-### Current Project Status
-- Application runs successfully on Android.
-- Flutter analysis passes.
-- Initial project structure is available on GitHub.
+13 December 2026: Splash Screen (Bahawal)
+Added the splash screen with the CaféConnect logo animation and loading indicator.
+After 3 seconds it opens the login or main screen, based on login status.
 
-### Next Steps
-- Review data models.
-- Review menu data.
-- Inspect AppState and local storage.
+Status: Does not build on its own yet, as the login and main screens are not uploaded.
+Next: Add the login screen and main navigation.
 
-## December 13, 2026 - Bahawal
-### Splash Screen
-- Added the splash screen with the CaféConnect logo animation and loading indicator.
-- It waits 3 seconds, then routes to the login screen or main screen based on login status.
+14 December 2026: Product Widgets (Umer)
+Added reusable widgets: product image, rating row, product card and product grid card.
+Added helper functions for quick add and opening a product.
 
-### Current Status
-- The login and main screens are not uploaded yet, so this stage does not build on its own.
+Status: Does not build yet; related screens are still pending.
+Next: Add the product detail screen.
 
-### Next Steps
-- Add the login screen and main navigation.
+14 December 2026: Product Detail Screen (Abdul Maab)
+Shows the item image, name, price, rating and description, with an add to cart option.
 
-## December 14, 2026 - Umer
-- Added reusable product widgets: product image, rating row, product card and product grid card.
-- Added helper functions for quick add and opening a product.
+Status: Cart flow still pending.
+Next: Add the cart screen.
 
-### Current Status
-- The app does not build yet because related screens and widgets are still to be uploaded.
+15 December 2026: Cart Screen (Abdul Maab)
+Lists selected items with quantity controls, item removal and the order total.
 
-### Next Steps
-- Add the product detail screen that these widgets will open.
+Status: Checkout still pending.
+Next: Add the shared common widgets.
 
-## 14 December 2026 - Abdul Maab
-- Added the product detail screen, showing the item image, name, price, rating and description, with an option to add it to the cart.
+15 December 2026: Common Widgets (Bahawal)
+Added shared UI elements such as buttons and input fields for a consistent design.
 
-### Current Status
-- Product detail screen is added; the cart flow is still pending.
+Status: Ready for use in other screens.
+Next: Add the home screen.
 
-### Next Steps
-- Add the cart screen.
+15 December 2026: Home Screen (Umer)
+Added a welcome section, categories and featured products for quick browsing.
 
-## 15 December 2026 - Abdul Maab
-- Added the cart screen, listing selected items with quantity controls, item removal and the order total.
+Status: Several connected screens still pending.
+Next: Add the login screen.
 
-### Current Status
-- Cart screen is added; checkout is still pending.
+16 December 2026: Login Screen (Bahawal)
+Added input fields, basic validation and navigation into the app after sign-in.
 
-### Next Steps
-- Add the common widgets shared across the remaining screens.
+Status: Main navigation still pending.
+Next: Add the customize screen.
 
-## 15 December 2026 - Bahawal
-- Added the common widgets, including shared UI elements such as buttons and input fields, to keep the design consistent across screens.
+16 December 2026: Customize Screen (Abdul Maab)
+Lets users adjust drink options, such as size and extras, before adding to the cart.
 
-### Current Status
-- Common widgets are added and ready to use in other screens.
+Status: Order flow still incomplete.
+Next: Add the order success screen.
 
-### Next Steps
-- Add the home screen.
+16 December 2026: Order Success Screen (Fakhar)
+Shows a confirmation after an order is placed, with a way to continue in the app.
 
-## 15 December 2026 - Umer
-- Added the home screen, with a welcome section, categories and featured products for quick browsing.
+Status: Checkout still pending.
+Next: Add the menu screen.
 
-### Current Status
-- Home screen is added; several connected screens are still pending.
+16 December 2026: Menu Screen (Umer)
+Displays café items by category so users can browse and open any product.
 
-### Next Steps
-- Add the login screen.
+Status: Menu screen added.
+Next: Add the checkout screen.
 
-## 16 December 2026 - Bahawal
-- Added the login screen, with input fields, basic validation and navigation into the app after signing in.
+17 December 2026: Checkout Screen (Abdul Maab)
+Lets users review items, check the total and place the order.
 
-### Current Status
-- Login screen is added; main navigation is still pending.
+Status: Main order flow screens are in place.
+Next: Add the favorites screen.
 
-### Next Steps
-- Add the customize screen for product options.
+17 December 2026: Favorites Screen (Umer)
+Shows saved products for quick access.
 
-## 16 December 2026 - Abdul Maab
-- Added the customize screen, where users can adjust their drink options, such as size and extras, before adding it to the cart.
+Status: Favorites screen added.
+Next: Add the orders screen.
 
-### Current Status
-- Customize screen is added; the order flow is still incomplete.
+17 December 2026: Orders Screen (Fakhar)
+Lists the user's orders with their main details.
 
-### Next Steps
-- Add the order success screen.
+Status: Main navigation still pending.
+Next: Add the main navigation.
 
-## 16 December 2026 - Fakhar
-- Added the order success screen, showing a confirmation message after an order is placed, with a way to continue in the app.
+17 December 2026: Main Navigation (Bahawal)
+Added a bottom navigation bar connecting Home, Menu, Favorites and Orders.
+The code file reached GitHub on 24 December.
 
-### Current Status
-- Order success screen is added; checkout is still pending.
+Next: Run analysis, test the ordering flow on Android and fix bugs.
 
-### Next Steps
-- Add the menu screen.
+18 December 2026: Profile Screen (Fakhar)
+Added the profile screen.
+19 December 2026: Admin Menu Screen (Bahawal)
+Added the admin menu screen.
+The code file reached GitHub on 24 December.
+24 December 2026: Main Navigation, Admin Menu and Rewards Screens (Bahawal)
+Found that three screen files were missing from GitHub and uploaded them:
+main_shell.dart: bottom navigation for Home, Menu, Favorites, Orders and Profile.
+admin_menu_screen.dart: add, edit and delete menu items.
+rewards_screen.dart: points, reward tiers, coffee stamp card, offers and coupon codes.
 
-## 16 December 2026 - Umer
-- Added the menu screen, displaying café items by category so users can browse and open any product.
-
-### Current Status
-- Menu screen is added.
-
-### Next Steps
-- Add the checkout screen to connect the cart with order placement.
-
-## 17 December 2026 - Abdul Maab
-- Added the checkout screen, where users review their items, check the total and place the order.
-
-### Current Status
-- Checkout screen is added, so the main screens of the order flow are in place.
-
-### Next Steps
-- Add the favorites screen.
-
-## 17 December 2026 - Umer
-- Added the favorites screen, showing the products a user has saved, for quick access later.
-
-### Current Status
-- Favorites screen is added.
-
-### Next Steps
-- Add the orders screen.
-
-## 17 December 2026 - Fakhar
-- Added the orders screen, listing the orders a user has placed, with their main details.
-
-### Current Status
-- Orders screen is added; main navigation is still pending.
-
-### Next Steps
-- Add the main navigation to connect the main screens.
-
-## 17 December 2026 - Bahawal
-- Added the main navigation with a bottom navigation bar to switch between the app's main sections.
-- Connected the main screens (Home, Menu, Favorites and Orders) so users can move between them from one place.
-
-### Current Status
-- Main navigation is added and the main screens are connected.
-
-### Next Steps
-- Run Flutter analysis, test the full ordering flow on Android and fix any bugs before final submission.
+Status: All locally imported screen files are now on GitHub.
+Next: Test a fresh clone with flutter analyze and flutter run.
 
 ## 18 December 2026 - Fakhar
 - Added the profile screen.
