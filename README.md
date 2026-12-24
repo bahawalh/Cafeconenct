@@ -4,9 +4,9 @@ A Flutter café ordering app with local customer accounts, a built-in administra
 
 ## Run the app
 
-1. Extract this project ZIP.
-2. Open the `cafeconnect` folder in VS Code.
-3. Open Terminal → New Terminal. This source archive does not include generated Android platform folders, so create them once with `flutter create .` (run this inside the `cafeconnect` folder).
+1. Clone the repository: `git clone https://github.com/bahawalh/Cafeconenct.git`
+2. Open the `Cafeconenct` folder in VS Code.
+3. Open Terminal → New Terminal.
 4. Then run:
 
    ```powershell
